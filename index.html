@@ -1,28 +1,67 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Test</title>
-        
-        <!-- link to style.css for formatting -->
-        <link rel="stylesheet" href="style.css">
+<html lang = "en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1">
 
-    </head>
+    <title>Suyash | About Me</title>
+        
+    <!-- fonts: link in all of them so I can add whatever whenever -->
+    <link rel = "preconnect" href = "https://fonts.googleapis.com">
+    <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin>
+
+    <!-- fonts I want: Bricolage Grotesque, Google Sans-->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Comic+Relief:wght@400;700&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Comic+Relief:wght@400;700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <!-- link to style.css for formatting -->
+    <link rel="stylesheet" href="style.css">
+</head>
         
 
-    <body>
-        
-        <h1>About Me</h1>
-        <ul>
-            <li>Hi, my name is Suyash!</li>
-            <li>I'm testing out CSS and HTML, cause they're new to me.</li>
-            <li>I love to code, but I've never fully made a program before!</li>
-            <li>I'm preparing to learn more about web development.</li>
-        </ul>
-        <p>So far I'm faving a lot of fun. Here's a random image I found:</p>
-        <img class="dog" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa8rGcywEoeE8sKBc-bC_eIappzCfaRSPJn33I_OLqc2plSJ4SyWf1-mk&s=10">
-        <p> ^ I styled this one with a specific class!! </p>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa8rGcywEoeE8sKBc-bC_eIappzCfaRSPJn33I_OLqc2plSJ4SyWf1-mk&s=10">
-        <p> ^ I didn't style this one in that dog class, so it is just a normal image. Never mind, I made an overall image tag in css. Note how it's just a little bigger.</p>
-        <p> anyways, this was a cool intro, and I'm probably gonna go start working on my actual project. Hoped you like this intro!</p>
-    </body>
+<body>
+    <main>
+        <header class = "hero">
+            <h1>Hi, I'm Suyash.</h1>
+            <p class = "label">I love to code, and I'm just getting started with WebDev.
+                This is my first page, built with plain HTML and CSS.
+            </p>
+        </header>
+
+        <section class = "about">
+            <h2>A tad bit about me</h2>
+            <ul class = "facts">
+                <li>I'm testing out HTML and CSS cuz they're new to me.</li>
+                <li>I love to code, but I've never fully made a program before.</li>
+                <li>I'm preparing to learn more about web dev so I can build way more cool stuff!</li>
+                <li>So far, I'm having a lot of fun. </li>
+            </ul>
+        </section>
+
+        <section class = "gallery">
+            <h2>Things I like</h2>
+            <p class = "hint">Hover over a photo to take a closer look...</p>
+            <div class = "gallery">
+                <figure class = "polaroid" style = "--tilt: -6deg; --delay: 0s;" tabindex = "0">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZB8VlMV5t-fomLI74WFlEtK6B4NgJnYj1LxWWdq2fNMRctCPnVxUVx8a3A10SzXExvSh8GZO5v29CAiI6FFbKCd2__uaFMYzceXPc6Q&s=10" alt = "fish (blub blub)">
+                    <figcaption>blub blub</figcaption>
+                </figure>
+
+                <figure class = "polaroid" style = "--tilt: 4deg; --delay: -1.5s;" tabIndex = "0">
+                    <img src = "https://www.nvidia.com/content/nvidiaGDC/us/en_US/geforce/graphics-cards/50-series/rtx-5090/_jcr_content/root/responsivegrid/nv_modalcontainer_170491730/nv_image.coreimg.100.1070.jpeg/1788439977659/geforce-rtx-5090-gallery-shot-3-ari.jpeg" alt = "RTX 5090">
+                    <figcaption>if only i could afford this...</figcaption>
+                </figure>
+
+                <figure class = "polaroid" style = "--tilt: -5deg; --delay: -3s;" tabIndex = "0">
+                    <img src = "https://images.penguinrandomhouse.com/cover/9781400079988" alt = "War and Peace by Tolstoy">
+                    <figcaption>fire book i'm reading</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <footer>
+            <p>That's it for now. Off to start my real project. -Suyash</p>
+        </footer>
+    </main>
+</body>
 </html>
