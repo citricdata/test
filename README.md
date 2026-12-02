@@ -2,10 +2,11 @@
 This is a simple portfolio I created to try out and test my skills in html and css. I wanted to see how far I could get, and I'm constantly improving!
 
 ## Description
-I made this program to write a little about me. I plan on adding more, for now it has a short description about me, along with some images.
+I made this program to write a little about me. I plan on adding more, for now it has a short description about me, along with some additional info.
 I was spending time setting up and learning css and html, such as adding images (which was very cool)!
 ### Screenshot
-You can find it at https://drive.google.com/file/d/1yyMPn4CAIjXQLnV2M-SAD-kfNf_cYI0k/view?usp=sharing
+![top half](image.png)
+![bottom half](image-1.png)
 
 ## Getting Started
 # Dependencies
