@@ -1,34 +1,194 @@
-/* font import */
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+/* ROOT COLORS & SIZE */
+:root {
+    --bg: #f0e8e8;
+    --text: #050549;
+    --blue: #3b4bff;
+    --red: #ff4f5e;
+    --paper: #ffffff;
+    --heading: 'Bricolage Grotesque', sans-serif;
+    --body: 'Google Sans', sans-serif;
+}
 
+/* base */
+* {
+    box-sizing: border-box;
 
+}
 
-/* styles */
 body {
-    place-items: center;
-    padding: 20px;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+}
+
+h1, h2 {
+    font-family: var(--heading);
+    line-height: 1.24;
+    margin: 0;
 }
 
 h1 {
-    font-family: 'Google Sans', sans-serif;
-    color:blue;
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--blue);
 }
 
-li {
-    font-family: 'Google Sans', sans-serif;
-    color:red;
-    margin-bottom: 10px;
+h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* hero */
+.hero {
+    margin-bottom: 4rem;
+}
+
+.label {
+    max-width: 34rem;
+    margin: 1.25rem 0 0;
+    font-size: 1.35rem;
+}
+
+/* about list */
+.about {
+    margin-bottom: 4.5rem;
+}
+
+.facts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-width: 36rem;
+}
+
+.facts li {
+    position: relative;
+    padding-left: 1.75rem;
+    margin-bottom: 0.75rem;
+}
+
+/* cool bullett */
+.facts li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: var(--red);
+    transition: transform 0.2s ease;
+}
+
+.facts li:hover:before {
+    transform: scale(1.5);
+}
+
+/* gallery */
+.hint {
+    margin: 0 0 2.5rem;
+    opacity: 0.7;
+}
+
+.gallery {
     display: flex;
-    gap: 1px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem;
+    padding: 1rem 0 2rem;
 }
 
-img.dog {
-    display:block;
-    width: 250px;
+/* polaroid, tilt & delay already set */
+.polaroid {
+    margin: 0;
+    width: 260px;
+    padding: 0.75rem 0.75rem 0.5rem;
+    background: var(--paper);
+    border-radius: 6px;
+    box-shadow: 0 10px 24px rgba(26, 31, 77, .18);
+    rotate: var(--tilt);
+    cursor: pointer;
+    animation: floeat 6s ease-in-out infinite;
+    animation-delay: var(--delay);
+    transition: rotate 0.4s ease, scale 0.4s ease, box-shadow 0.4s ease;
 }
 
-img {
-    display:block;
-    width: 300px;
-    
+/* stagger middle photo */
+.polaroid:nth-child(2) {
+    margin-top: 2rem;
+}
+
+.polaroid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.polaroid figcaption {
+    font-family: var(--heading);
+    font-weight: 700;
+    text-align: center;
+    padding: 0.7rem 0 0.4rem;
+}
+
+/* hover things */
+.polaroid:hover,
+.polaroid:focus-visible {
+    rotate: 0deg;
+    scale: 1.2;
+    z-index: 2;
+    box-shadow: 0 22px 40px rgba(26, 31, 77, .3);
+    outline: none;
+}
+
+.polaroid:focus-visible {
+    outline: 3px solid var (--blue);
+    outline-offset: 4px;
+}
+
+@keyframes float{
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -10px;
+    }
+}
+
+footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--ink);
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding-top: 2.5rem;
+    }
+
+    .polaroid:nth-child(2) {
+        margin-top: 0;
+    }
+}
+
+/* turn off for those who turned off animations */
+@media(prefers-reduced-motion: reduce) {
+    .polaroid {
+        animation: none;
+        transition: none;
+    }
 }
